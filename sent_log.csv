@@ -580,3 +580,8 @@ date_sent,question_hash,topic,company,question_snippet
 2026-11-28,5adb38f403c24119,System Design,Infosys,"Suppose you developed a train ticket booking system. Suddenly, a huge number of "
 2026-11-28,1522bc94fa406897,System Design,Blind,Design a product for a theme park.
 2026-11-28,3896b86b48473cd2,System Design,Blind,What kind of user interface and experience would you prioritize while designing 
+2026-12-01,87dac4baa4de30fa,DSA,Amazon,"Design a system to manage course dependencies, where a student can take at most "
+2026-12-01,9fd61b7956ce44ea,DSA,Microsoft,An optimization problem requiring a greedy approach with additional constraints 
+2026-12-01,4be43094fa0dfd50,DSA,Microsoft,A data structure manipulation problem requiring in-place implementation with str
+2026-12-01,901da2079ad2ba14,System Design,Microsoft,"Design a core platform messaging/alerting system, focusing on structuring core a"
+2026-12-01,d91a4c7028b3bb76,System Design,Microsoft,"Design a real-time collaborative application, with a strong focus on state synch"
