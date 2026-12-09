@@ -585,3 +585,8 @@ date_sent,question_hash,topic,company,question_snippet
 2026-12-01,4be43094fa0dfd50,DSA,Microsoft,A data structure manipulation problem requiring in-place implementation with str
 2026-12-01,901da2079ad2ba14,System Design,Microsoft,"Design a core platform messaging/alerting system, focusing on structuring core a"
 2026-12-01,d91a4c7028b3bb76,System Design,Microsoft,"Design a real-time collaborative application, with a strong focus on state synch"
+2026-12-09,eccb0b4b39150a83,DSA,Google,Count people visible to the last person. Person A is visible to person B if ther
+2026-12-09,66ea0f462457e511,DSA,Google,"Given a binary tree and a sum range [lmin, lmax] , determine whether there exist"
+2026-12-09,c058fad04356ff42,DSA,Microsoft,Reverse words in a given string without using extra space.
+2026-12-09,a0497be116b1ac36,System Design,Microsoft,Design Microsoft Teams chat messaging backend.
+2026-12-09,2b55fd5d48407809,System Design,Microsoft,"Design a scalable, global push notification service."
