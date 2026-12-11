@@ -590,3 +590,8 @@ date_sent,question_hash,topic,company,question_snippet
 2026-12-09,c058fad04356ff42,DSA,Microsoft,Reverse words in a given string without using extra space.
 2026-12-09,a0497be116b1ac36,System Design,Microsoft,Design Microsoft Teams chat messaging backend.
 2026-12-09,2b55fd5d48407809,System Design,Microsoft,"Design a scalable, global push notification service."
+2026-12-11,27111ddf56b910d8,DSA,Amazon,Sum of efficiencies based on subarray concatenations
+2026-12-11,3387007ead9d8f69,DSA,Amazon,Distance between two nodes in a binary tree
+2026-12-11,30df67d52909fe12,DSA,Amazon,"Stack with O(1) push, pop, top, and getMiddle"
+2026-12-11,ff5e4016b53141b4,System Design,Google,Design Google Maps
+2026-12-11,a1cfd71c1d03be00,System Design,Google,Design YouTube
