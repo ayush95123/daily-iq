@@ -595,3 +595,8 @@ date_sent,question_hash,topic,company,question_snippet
 2026-12-11,30df67d52909fe12,DSA,Amazon,"Stack with O(1) push, pop, top, and getMiddle"
 2026-12-11,ff5e4016b53141b4,System Design,Google,Design Google Maps
 2026-12-11,a1cfd71c1d03be00,System Design,Google,Design YouTube
+2026-12-12,38fe42dfcb5d187c,DSA,Samsung Research Institute,"Given a string and multiple ranges, count vowels in each range."
+2026-12-12,6327f8a8e750df22,DSA,Samsung Research Institute,Find the prefix common array of two arrays.
+2026-12-12,5105c5d7ba598df2,DSA,Superjoin,Find duplicates in an array without extra space (tortoise and hare variant).
+2026-12-12,d8c7461aac0be19c,System Design,xAI (Grok team),Design a system to turn millions of user conversations into encyclopedia article
+2026-12-12,ade599c77e89af42,System Design,Attentive,Design a product catalog system.
