@@ -605,3 +605,8 @@ date_sent,question_hash,topic,company,question_snippet
 2026-12-15,21bf415d684e23ec,DSA,Amazon,"Problem 3: Stack with O(1) push, pop, top, and getMiddle."
 2026-12-15,26775c70e70245d2,System Design,Google,Design a Daily Slowest-Query Report for BigQuery with Fixed Day Windows
 2026-12-15,93e0cf1350341158,System Design,Google,Design a Read-Only Backend for a Billion Identifiers
+2026-12-21,09c2c22eb8222b0c,DSA,N/A,"Given a specific array or string processing problem, implement a solution and ex"
+2026-12-21,fc0032fddc3a1845,DSA,N/A,If we're at a given number then all we have to check is if its complimentary num
+2026-12-21,4af20b88e25aba7b,DSA,N/A,What is the celebrity problem?
+2026-12-21,de467765ebcdcf8c,System Design,N/A,Design a generalized inference system from the backend (focus on scheduling)
+2026-12-21,9ef027035a71e042,System Design,N/A,Design a system meant for a one-time event (super bowl ad)
