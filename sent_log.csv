@@ -610,3 +610,8 @@ date_sent,question_hash,topic,company,question_snippet
 2026-12-21,4af20b88e25aba7b,DSA,N/A,What is the celebrity problem?
 2026-12-21,de467765ebcdcf8c,System Design,N/A,Design a generalized inference system from the backend (focus on scheduling)
 2026-12-21,9ef027035a71e042,System Design,N/A,Design a system meant for a one-time event (super bowl ad)
+2026-12-24,c657cca2089ff7c1,DSA,Google,"Given an array of integers nums and an integer k, return the k most frequent ele"
+2026-12-24,dad2fb51585a306f,DSA,Apple,Find the median of two sorted arrays.
+2026-12-24,ac216f9623c52d2d,DSA,Netflix,"Given a binary tree, find its inorder traversal."
+2026-12-24,112d538c00764ac1,System Design,Amazon,Design a URL shortener like TinyURL.
+2026-12-24,ba058453b87bb018,System Design,Meta,Design a system to count unique visitors on a webpage.
