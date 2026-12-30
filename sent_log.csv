@@ -615,3 +615,7 @@ date_sent,question_hash,topic,company,question_snippet
 2026-12-24,ac216f9623c52d2d,DSA,Netflix,"Given a binary tree, find its inorder traversal."
 2026-12-24,112d538c00764ac1,System Design,Amazon,Design a URL shortener like TinyURL.
 2026-12-24,ba058453b87bb018,System Design,Meta,Design a system to count unique visitors on a webpage.
+2026-12-30,e8ee9f38af35a592,DSA,Amazon,"Custom BFS problem, progressively adding constraints until it became a multi-sou"
+2026-12-30,c1b336183bc07312,DSA,Amazon,Path operations on an n-ary tree.
+2026-12-30,a860b9e718a3ea41,DSA,Amazon,String manipulation based on KMP algorithm.
+2026-12-30,4b2654b5015cb4b2,System Design,Amazon,"Design a system similar to Amazon Locker, but in reverse. A customer needs to re"
